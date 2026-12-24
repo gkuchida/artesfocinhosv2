@@ -37,7 +37,7 @@ body,
 
 /* Banner Hero */
 .hero-banner {
-  background-color: #eef3ff;
+  background-color: #FAF7F2;
   border-radius: 12px;
   padding: 28px 40px;
   display: flex;
@@ -85,7 +85,7 @@ body,
 }
 
 .whatsapp-btn {
-  background-color: #2b6cb0;
+  background-color: #4169E1;
   color: #ffffff;
   text-decoration: none;
   padding: 12px 28px;
@@ -107,7 +107,7 @@ body,
 }
 
 .category-card {
-  background-color: #eef3ff;
+  background-color: #F8F5EE;
   border-radius: 12px;
   padding: 18px 14px;
   display: flex;

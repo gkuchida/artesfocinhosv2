@@ -1,0 +1,87 @@
+[
+   {
+    "id": "bandana-pet",
+    "nome": "Bandana Pet",
+    "descricao": "Acabamento leve e confortável para o passeio, fotos ou rotina do pet.\nDisponível em estampas variadas e <strong>ajuste prático no pescoço</strong> sem apertar. \nO fecho pode ser com elástico, velcro ou botão.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/Bandana Elástico Verde_Fte.PNG",
+      "/public/images/Bandana Elástico Verde_Costas.PNG"
+    ]
+  },
+  {
+    "id": "bandanafestiva",
+    "nome": "Bandanas Festivas",
+    "descricao": "Vai ter festa, ensaio ou data especial?\nProduzimos bandanas e colarinhos temáticos no tema que você desejar, em tricoline, com opções de fechamento em velcro, botão ou inteiro fechado com elástico.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/bandana_abobora.PNG",
+      "/public/images/Colarinho_Festivo.jpeg",
+      "/public/images/bandana_fantasma.PNG"
+    ]
+  },
+  {
+    "id": "cama-pet-sob-encomenda",
+    "nome": "Cama Pet Sob Encomenda",
+    "descricao": "Cama pet artesanal feita sob encomenda, adaptada exatamente às medidas que o seu pet precisa.\nAs laterais estruturadas em espuma oferecem apoio firme, enquanto o centro em fibra garante aconchego, com <strong>zíper para facilitar a lavagem da capa</strong>.",
+    "tecidos": [
+      "Tricoline",
+      "Popeline",
+      "Nylon 600",
+      "Nylon emborrachado (Bagum)"
+    ],
+    "imagensPopup": [
+      "/public/images/CamaPet_Lateral.PNG",
+      "/public/images/CamaPet_Geral.PNG"
+    ]
+  },
+  {
+    "id": "capacama",
+    "nome": "Capa para camas Pet",
+    "descricao": "A cama ainda tá boa, só a capa cansou?\nRenovamos a capa da cama do seu pet sob medida, seguindo exatamente as dimensões que você passar e o tecido ideal para o clima ou rotina da casa.\nReferências já produzidas: fleece, flanela, tricoline e moletom.\nPara fazer o seu pedido, é só nos enviar as medidas: largura, comprimento e altura do enchimento.",
+    "tecidos": [
+      "Tricoline",
+      "Fleece",
+      "Moletom",
+      "Flanela",
+      "Entre outros"
+    ],
+    "imagensPopup": [
+      "/public/images/capa_cama_cima.PNG",
+      "/public/images/Capa_cama_baixo.PNG"
+    ]
+  },
+  {
+    "id": "festivo",
+    "nome": "Gorro Natalino Pet",
+    "descricao": "Gorro natalino artesanal confeccionado em <strong>tricoline</strong>, leve e confortável para fotos e festas.\nConta com <strong>ponteira com elástico</strong> para adaptar melhor ao pet sem apertar.",
+    "tecidos": [
+      "Tricoline",
+      "Pelúcia / Sherpa"
+    ],
+    "imagensPopup": [
+      "/public/images/Gorro_P_Desenho.PNG"
+    ]
+  },
+  {
+    "id": "manta",
+    "nome": "Manta Pet",
+    "descricao": "Manta pet artesanal feita sob encomenda, adaptada <strong>nas medidas que o seu pet precisar</strong>.\nToque macio e aquecimento na medida certa para o dia a dia, disponível em <strong>soft</strong> ou <strong>fleece</strong>.",
+    "tecidos": [
+      "Soft",
+      "Fleece"
+    ],
+    "imagensPopup": [
+      "/public/images/Manta_Geral.PNG",
+      "/public/images/Manta-Detalhe.PNG"
+    ]
+  }
+]
+
+
+
+

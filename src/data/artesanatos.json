@@ -1,0 +1,70 @@
+[
+    {
+    "id": "embalagem",
+    "nome": "Embalagem de Tricoline",
+    "descricao": "Saquinho em tricoline, ideal para embalagem de presente ou organização. Temos alguns tamanhos a pronta entrega e também fazemos sob encomenda.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/Saquinho_FTE.PNG"
+    ]
+    },
+   {
+    "id": "panoprato",
+    "nome": "Pano de Prato",
+    "descricao": "Do clássico ao estampado: panos de prato pé de galinha com bainha em tricoline, prontos para o dia a dia ou decorados sob encomenda.",
+    "tecidos": [
+      "Tricoline",
+      "Pano de algodão pé de galinha"
+    ],
+    "imagensPopup": [
+      "/public/images/Pano_Galinha.PNG",
+      "/public/images/Pano_Mistico.PNG"
+    ]
+  },
+  {
+    "id": "puxasacorolo",
+    "nome": "Puxa-Saco",
+    "descricao": "Organize a cozinha sem perder o charme: puxa-saco em tricoline com elástico, produzido sob encomenda para combinar com o seu espaço.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/PuxaSaco.PNG"
+    ]
+  },
+  {
+    "id": "puxasacofrontal",
+    "nome": "Puxa Saco Frontal",
+    "descricao": "Mais praticidade na cozinha: puxa-saco com abertura frontal e alça para pendurar, produzido sob encomenda para combinar com a sua decoração.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/PS_Abertura_Superior-removebg-preview.png"
+    ]
+  },
+  {
+    "id": "portaprendedorbraco",
+    "nome": "Porta Prendedor de Braço",
+    "descricao": "Mais agilidade na hora de estender roupa: porta-prendedor de braço em tricoline, produzido sob encomenda para combinar com o seu dia a dia.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/Porta prendedor_Braço.png"
+    ]
+  },
+  {
+    "id": "portaprendedorpescoco",
+    "nome": "Porta Prendedor de Pescoço",
+    "descricao": "Mais praticidade no varal: porta-prendedor de pescoço em tricoline, produzido sob encomenda para combinar com o seu dia a dia.",
+    "tecidos": [
+      "Tricoline"
+    ],
+    "imagensPopup": [
+      "/public/images/Porta prendedor_FTE.png"
+    ]
+  }
+]

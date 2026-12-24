@@ -6,6 +6,11 @@ import PersonalizadaPage from './personalizadas/page.jsx';
 import CamisetasProntasPage from './camisetasprontas/page.jsx';
 import './App.css';
 import ModaPetPage from './modapet/page.jsx';
+import AcessoriosPetPage from './acessorios/page.jsx';
+import Artesanatos from './artesanato/page.jsx';
+import SobrePage from './sobre/page.jsx';
+import StatsCounter from './contadorentregas/page.jsx';
+import Avaliacoes from './avaliacoes/page.jsx'; 
 
 function Home() {
   const numeroWhatsApp = '5541999218178';
@@ -27,7 +32,7 @@ function Home() {
       imagem: '/images/Matelasse_Jeans_Costas.PNG',
       descricao:
         'De peças leves para o verão a casacos quentinhos para o inverno.',
-      rota: '/moda-pet',
+      rota: '/modapet',
     },
     {
       titulo: 'Acessórios Pet',
@@ -93,6 +98,8 @@ function Home() {
           </Link>
         ))}
       </section>
+       <StatsCounter />
+       <Avaliacoes />
     </main>
   );
 }
@@ -111,7 +118,10 @@ function App() {
             element={<CamisetasProntasPage />}
           />
           <Route path="/modapet" element={<ModaPetPage />} />
-        </Routes>
+          <Route path="/acessorios" element={<AcessoriosPetPage />} />
+          <Route path="/artesanatos" element={<Artesanatos />} />
+          <Route path="/sobre" element={<SobrePage />} />
+        </Routes>      
 
         <Footer />
       </div>

@@ -1,208 +1,138 @@
-.personalizada-container {
-  width: 100%;
-  background-color: #ffffff;
-  padding: 36px 24px 56px;
-}
-
-.personalizada-content {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-/* Cabeçalho da página */
-.personalizada-header {
-  text-align: center;
-  margin-bottom: 36px;
-}
-
-.personalizada-title {
-  font-size: 2rem;
-  font-weight: 700;
-  color: #111111;
-  margin-bottom: 12px;
-  display: inline-block;
-  border-bottom: 4px solid #4169e1;
-  padding-bottom: 6px;
-  margin-bottom: 30px;
-}
-
-.personalizada-subtitle {
-  font-size: 1.1rem;
-  color: #222222;
-  max-width: 780px;
-  margin: 0 auto;
-  line-height: 1.5;
-}
-
-/* Grid principal */
-.personalizada-grid {
-  display: grid;
-  grid-template-columns: 380px 1fr;
-  gap: 48px;
-  align-items: start;
-}
-
-/* Imagens */
-.personalizada-images {
-  position: relative;
+/* Botões lado a lado no topo */
+.prontas-cta-wrapper {
   display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.personalizada-img {
-  width: 240px;
-  height: 290px;
-  object-fit: cover;
-  border-radius: 10px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
-  background-color: #eef3ff;
-}
-
-.personalizada-img.img-bottom {
-  align-self: flex-end;
-  margin-top: -80px;
-}
-
-/* Botões e informações */
-.personalizada-info {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-}
-
-.personalizada-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
+  justify-content: center;
   align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
-/* Botões iguais ao Figma */
-.personalizada-top-action {
-  display: flex;
-  justify-content: flex-start;
-  margin-bottom: 12px;
-}
-
-.personalizada-bottom-action {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 24px;
-}
-
-.btn-azul {
+.prontas-personalizar-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #2b6cb0;
-  color: #ffffff;
-  border: none;
-  padding: 14px 32px;
+  padding: 12px 24px;
   border-radius: 999px;
-  font-size: 1rem;
-  font-weight: 600;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background-color 0.2s;
-}
-
-.btn-azul:hover {
-  background-color: #1e4e8c;
-}
-
-/* Isolamento total para o bloco "Como Funciona a Personalização" */
-.personalizada-steps,
-.personalizada-steps * {
-  box-sizing: border-box;
-  text-align: left !important;
-  float: none !important;
-}
-
-.personalizada-steps {
-  width: 100%;
-  background: transparent;
-  padding: 0;
-  color: #000000;
-}
-
-.personalizada-steps h2 {
-  font-size: 1.05rem;
+  border: 2px solid #4169e1;
+  background-color: transparent;
+  color: #4169e1;
   font-weight: 700;
-  margin: 0 0 8px 0;
-  line-height: 1.3;
-  color: #000000;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.personalizada-steps > ol {
-  display: block;
+.prontas-personalizar-btn:hover {
+  background-color: #4169e1;
+  color: #ffffff;
+}
+
+/* Modal / Popup */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 1000;
+}
+
+.modal-content {
+  position: relative;
+  background-color: #ffffff;
+  border-radius: 16px;
+  max-width: 780px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  color: #555;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+
+.modal-close-btn:hover {
+  background-color: #f0f0f0;
+  color: #111;
+}
+
+.modal-title {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+  color: #1f2937;
+  padding-right: 32px;
+}
+
+.modal-subtitle {
+  margin: 0 0 20px;
+  color: #4b5563;
+  font-size: 0.98rem;
+}
+
+.modal-body-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.modal-images {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+}
+
+.modal-steps {
   margin: 0;
-  padding-left: 1.25rem; /* espaço fixo para 1., 2., 3. */
-  list-style-type: decimal;
-  list-style-position: outside;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #374151;
+  line-height: 1.5;
 }
 
-.personalizada-steps > ol > li {
-  display: list-item;
-  margin-bottom: 8px;
-  line-height: 1.45;
+.modal-steps ul {
+  margin-top: 6px;
+  padding-left: 18px;
 }
 
-.personalizada-steps > ol > li > ul {
-  display: block;
-  margin: 4px 0 6px 0;
-  padding-left: 1.25rem; /* recuo limpo para as bolinhas */
-  list-style-type: disc;
-  list-style-position: outside;
+.modal-footer {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
 }
 
-.personalizada-steps > ol > li > ul > li {
-  display: list-item;
-  margin-bottom: 2px;
-  line-height: 1.4;
-}
-
-/* Responsivo */
-@media (max-width: 900px) {
-  .personalizada-grid {
+@media (max-width: 640px) {
+  .modal-body-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
   }
 
-  .personalizada-images {
+  .modal-images {
     flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
   }
 
-  .personalizada-img {
-    width: 46%;
-    min-width: 200px;
-    height: 250px;
-  }
-
-  .personalizada-img.img-bottom {
-    align-self: auto;
-    margin-top: 0;
-  }
-
-  .personalizada-actions {
-    justify-content: center;
-  }
-}
-
-@media (max-width: 550px) {
-  .personalizada-title {
-    font-size: 1.55rem;
-  }
-
-  .personalizada-img {
-    width: 100%;
-    height: 260px;
-  }
-
-  .btn-primary,
-  .btn-secondary {
-    width: 100%;
+  .modal-img {
+    width: calc(50% - 6px);
   }
 }

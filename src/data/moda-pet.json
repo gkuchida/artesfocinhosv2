@@ -1,0 +1,86 @@
+[
+  {
+    "id": "blusa-basica",
+    "nome": "Blusa básica",
+    "imagensPopup": ["/public/images/Basica_Fte.PNG", "/public/images/Basica_Verso.PNG"],
+    "descricao": "A peça essencial para o dia a dia. Versátil, prática e oferece aconchego total sem restringir o movimento.",
+    "tecidos": ["Fleece", "Soft", "Moletom"]
+  },
+  {
+    "id": "raglan",
+    "nome": "Blusa Raglan",
+    "imagensPopup": ["/public/images/Blusa Raglan_Fte.PNG", "/public/images/Blusa Raglan_Verso.PNG"],
+    "descricao": "Combina o máximo conforto com um toque esportivo e moderno. O design de mangas com corte diagonal (Raglan) garante um ajuste superior nos ombros e permite a combinação de cores contrastantes.",
+    "tecidos": ["Fleece", "Soft", "Moletom"]
+  },
+  {
+    "id": "capadf",
+    "nome": "Capa Dupla Face",
+    "imagensPopup": ["/public/images/ColeteDF_Fte.PNG", "/public/images/ColeteDF_Costas.PNG"],
+    "descricao": "Peça mais versátil, oferecendo dois looks e duas camadas de proteção em uma só. Fechamento Seguro: Possui ajuste prático e resistente com velcro no pescoço e no tórax, facilitando o vestir sem incomodar.",
+    "tecidos": ["Fleece", "Soft", "Moletom", "Matelassê", "Jeans"]
+  },
+  {
+    "id": "capa-veste-facil",
+    "nome": "Capa Veste Fácil",
+    "imagensPopup": ["/public/images/VF_Fte.PNG", "/public/images/VF_Costas.PNG"],
+    "descricao": "Pensada para vestir rápido e com conforto, excelente para pets que não gostam de passar pela cabeça. É o modelo ideal para cães idosos ou aqueles que têm dificuldade ou não gostam de esticar as patas, pois só precisa passar pela cabeça e fechar no tórax com o velcro. Protege eficientemente a região do peito e do tronco, mantendo o aquecimento.",
+    "tecidos": ["Fleece", "Soft", "Moletom", "Matelassê", "Jeans", "Pele artificial"]
+  },
+  {
+    "id": "capachuva",
+    "nome": "Capa de Chuva",
+    "imagensPopup": ["/public/images/CapaChuva_Fte.PNG", "/public/images/CapaChuva_Costas.PNG"],
+    "descricao": "Proteção contra chuva e umidade para manter o pet seco nos passeios.",
+    "tecidos": ["Nylon 60 Emborrachado"]
+  },
+  {
+    "id": "colete",
+    "nome": "Colete",
+    "imagensPopup": ["/public/images/colete_fte.PNG", "/public/images/colete_costas.PNG"],
+    "descricao": "Aquece o tronco mantendo os braços livres para correr e brincar.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Matelassê", "Jeans", "Pele artificial"]
+  },
+  {
+    "id": "jaqueta",
+    "nome": "Jaqueta Fechamento no Peito",
+    "imagensPopup": ["/public/images/Jaqueta_Azul_Fte.PNG", "/public/images/Jaqueta_Azul_Costas.PNG"],
+    "descricao": "Modelo que oferece cobertura e aquecimento completo para os dias mais frios. Possui fechamento prático e seguro com velcro ajustável no peito, garantindo um ótimo ajuste.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Matelassê", "Jeans", "Pele artificial"]
+  },
+  {
+    "id": "jaquetaziper",
+    "nome": "Jaqueta Fechamento nas Costas",
+    "imagensPopup": ["/public/images/Jaqueta_Fte.PNG", "/public/images/Jaqueta_Costas.PNG"],
+    "descricao": "Acabamento estruturado com zíper nas costas para ajuste firme e confortável.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Matelassê", "Jeans", "Pele artificial"]
+  },
+  {
+    "id": "vestidobabado",
+    "nome": "Vestido Babadinho",
+    "imagensPopup": ["/public/images/Babadinho_Fte.PNG", "/public/images/Babadinho_costas.PNG"],
+    "descricao": "Um modelo super delicado, pensado para proporcionar aconchego e muito charme. Ideal para quem busca uma roupinha quentinha, confortável e com caimento fofo para a sua pet.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Jeans"]
+  },
+  {
+    "id": "vestidoraglan",
+    "nome": "Vestido Raglan",
+    "imagensPopup": ["/public/images/Vestido_Cachecol_fte.PNG", "/public/images/Vestido_Cachecol_Costas.PNG"],
+    "descricao": "Peça única e charmosa, combinando a praticidade de uma blusa com o charme de uma saia.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Jeans"]
+  },
+  {
+    "id": "vestidoregata",
+    "nome": "Vestido Regata",
+    "imagensPopup": ["/public/images/Vestido Regata_FTE.PNG", "/public/images/Vestido Regata_Verso.PNG"],
+    "descricao": "Ideal para quem busca conforto e frescor sem abrir mão do estilo.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Jeans"]
+  },
+  {
+    "id": "vestidoombro",
+    "nome": "Vestido Sem Ombro",
+    "imagensPopup": ["/public/images/SemOmbro_Fte.PNG", "/public/images/SemOmbro_Costas.PNG"],
+    "descricao": "Estilo diferenciado com caimento delicado e confortável.",
+    "tecidos": ["Fleece","Soft", "Moletom", "Jeans"]
+  }
+]

@@ -1,0 +1,23 @@
+.visitor-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(240, 196, 76, 0.45);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-size: 0.85rem;
+}
+
+.visitor-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #F0C44C;
+}
+
+.visitor-badge strong {
+  color: #F0C44C;
+  font-weight: 700;
+}

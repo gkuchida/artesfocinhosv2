@@ -18,7 +18,7 @@
   text-align: center;
 }
 
-/* Grade de 4 colunas no desktop: 3 linhas de 4 + 13º centralizado */
+/* Grade de 4 colunas no desktop */
 .modapet-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -73,8 +73,8 @@
 }
 
 .modapet-plus-btn {
-  width: 84px;
-  height: 44px;
+  width: 34px;
+  height: 34px;
   border-radius: 999px;
   border: none;
   background-color: #2b6cb0;
@@ -94,43 +94,275 @@
   transform: translateY(-1px);
 }
 
-/* Centraliza o 13º card na 4ª linha */
-.modapet-card:nth-child(13):last-child {
-  grid-column: 1 / -1;
-}
-
-/* Faixa de detalhe ao clicar em "+" */
-.modapet-detalhe {
-  margin-top: 28px;
-  padding: 16px 22px;
-  border-radius: 10px;
-  background-color: #eef3ff;
-  border-left: 5px solid #2b6cb0;
+/* Popup / Modal */
+.modapet-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(17, 17, 17, 0.62);
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 14px;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
 }
 
-.modapet-detalhe-texto {
-  font-size: 0.95rem;
+.modapet-modal {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 92vh;
+  overflow-y: auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 18px 20px 22px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
+  text-align: justify;
+  animation: modapet-modal-entrar 0.18s ease-out;
+}
+
+@keyframes modapet-modal-entrar {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modapet-modal-fechar {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 999px;
+  background-color: #eef3ff;
   color: #111111;
+  font-size: 1.4rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.modapet-modal-fechar:hover {
+  background-color: #dce6ff;
+}
+
+.modapet-modal-galeria {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.modapet-modal-img-box {
+  width: 100%;
+  height: 155px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8faff;
+  border-radius: 12px;
+  padding: 8px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.modapet-modal-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.modapet-modal-titulo {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111111;
+  text-align: center;
+}
+
+.modapet-modal-descricao {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #333333;
+  text-align: justify;
+}
+
+.descricao {
+  white-space: pre-line;
+}
+
+.modapet-modal-tecidos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto 18px;
+  color: #333333;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+.modapet-modal-tecidos ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 8px auto 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px 24px;
+  text-align: left;
+  width: fit-content;
+}
+
+.modapet-modal-tecidos li {
+  margin-bottom: 4px;
+}
+
+.modapet-modal-tecidos ul.is-two-cols {
+  grid-template-columns: repeat(2, minmax(120px, 1fr));
+  width: 100%;
+  max-width: 360px;
 }
 
 .modapet-whats-link {
-  padding: 10px 20px;
-  border-radius: 999px;
-  background-color: #2b6cb0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  min-width: 220px;
+  max-width: 100%;
+  margin: 22px auto 0;
+  padding: 12px 24px;
+  border-radius: 999px; /* ou 10px, combinando com os cards */
+  background-color: #1f7a4c; /* verde mais sóbrio, menos "neon" */
   color: #ffffff;
-  font-size: 0.9rem;
   font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1;
   text-decoration: none;
-  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+  transition: background-color 0.15s ease, transform 0.15s ease;
 }
 
 .modapet-whats-link:hover {
-  background-color: #1e4e8c;
+  background-color: #17613c;
+  transform: translateY(-1px);
+}
+
+.modapet-voltar-topo {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 40;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: #2b6cb0; 
+  color: #ffffff;
+  font-size: 2rem;
+  line-height: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+  transition: transform 0.15s ease, background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.modapet-voltar-topo:hover {
+  transform: translateY(-2px);
+  background-color: #111827;
+}
+
+.modapet-voltar-topo:focus-visible {
+  outline: 3px solid rgba(31, 41, 55, 0.35);
+  outline-offset: 2px;
+}
+
+/* Linha do título + badge de pronta entrega */
+.modapet-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-bottom: 24px;
+}
+
+.modapet-header-row .modapet-title {
+  margin-bottom: 0;
+}
+
+.modapet-pronta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid #daa520;
+  background-color: #fff8e1;
+  color: #7a5800;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(218, 165, 32, 0.2);
+  transition: transform 0.15s ease, background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.modapet-pronta-badge:hover {
+  background-color: #daa520;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(218, 165, 32, 0.35);
+}
+
+.modapet-pronta-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.modapet-modal-legenda {
+  margin: -6px 0 12px;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #6b7280;
+  text-align: center;
+}
+
+.modapet-header-row .modapet-title {
+  margin-bottom: 0;
+}
+
+.modapet-header-row .modapet-pronta-badge {
+  position: absolute;
+  right: 0;
+  top: 35%;
+  transform: translateY(-50%);
+}
+
+.modapet-header-row .modapet-pronta-badge:hover {
+  transform: translateY(calc(-50% - 1px));
+}
+
+@media (max-width: 600px) {
+  .modapet-voltar-topo {
+    right: 14px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
 }
 
 /* Tablet */
@@ -138,10 +370,6 @@
   .modapet-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px 18px;
-  }
-
-  .modapet-card:nth-child(13):last-child {
-    grid-column: auto;
   }
 }
 
@@ -156,11 +384,15 @@
     gap: 18px 12px;
   }
 
-  .modapet-card:nth-child(13):last-child {
-    grid-column: 1 / -1;
-  }
-
   .modapet-img-box {
     height: 150px;
+  }
+
+  .modapet-modal-galeria {
+    grid-template-columns: 1fr;
+  }
+
+  .modapet-modal-img-box {
+    height: 140px;
   }
 }

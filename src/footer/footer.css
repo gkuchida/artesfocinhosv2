@@ -1,21 +1,81 @@
+:root {
+  --azul-principal: #2E5090;     /* Cabeçalho e rodapé */
+  --mostarda-marca: #DAA520;     /* Botão, bordas e detalhes */
+  --mostarda-claro: #F0C44C;     /* Ícones e hover no fundo azul */
+  --mostarda-hover: #C69214;     /* Hover do botão principal */
+  --fundo-card: #FAF7F2;         /* Fundo quente do banner e cards */
+  --texto-escuro: #1E293B;       /* Textos principais */
+  --texto-claro: #FFFFFF;        /* Textos sobre o azul */
+}
+
 .footer {
-  background-color: #DAA520;
-  color: #000000;
+  background-color: var(--azul-principal);
+  border-top: 3px solid var(--mostarda-marca);
+  color: var(--texto-claro);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 20px 16px;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.footer-links {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  padding: 14px 20px;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 16px 24px;
+  width: 100%;
+  max-width: 1200px;
 }
 
 .footer-item {
+  color: var(--texto-claro);
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  color: #000000;
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer-item svg {
+  color: var(--mostarda-claro);
+}
+
+a.footer-item:hover {
+  color: var(--mostarda-claro);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.visitor-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  
+  
+  
+  color: #FFFFFF;
+  font-size: 0.85rem;
+}
+
+
+
+.footer-copyright {
+  width: 100%;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.8);
+  padding-top: 8px;
+  border-top: 1px solid rgba(240, 196, 76, 0.2); /* linha bem sutil só separando o copyright; apague se quiser zero borda */
 }

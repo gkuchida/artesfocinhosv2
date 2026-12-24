@@ -24,16 +24,16 @@ function Header() {
         </NavLink>
         <NavLink to="/modapet" className="nav-link">
           Moda Pet
-        </NavLink>
+        </NavLink>        
         <NavLink to="/acessorios" className="nav-link">
           Acessórios Pet
         </NavLink>
-        <NavLink to="/artesanatos" className="nav-link">
-          Artesanatos
-        </NavLink>
-        <NavLink to="/camisetas" className="nav-link">
+         <NavLink to="/camisetas" className="nav-link">
           Camisetas
         </NavLink>
+        <NavLink to="/artesanatos" className="nav-link">
+          Artesanatos
+        </NavLink>       
         <NavLink to="/sobre" className="nav-link">
           Sobre
         </NavLink>

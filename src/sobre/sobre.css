@@ -1,0 +1,133 @@
+.sobre-container {
+  --so-primary: #1f4e79;
+  --so-primary-dark: #163857;
+  --so-surface: #ffffff;
+  --so-bg: #f6f7f9;
+  --so-text: #1f2937;
+  --so-border: #e5e7eb;
+
+  width: 100%;
+  min-height: 70vh;
+  background-color: var(--so-bg);
+  color: var(--so-text);
+  padding: 32px 16px 64px;
+  box-sizing: border-box;
+}
+
+.sobre-content {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sobre-title {
+  text-align: center;
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  color: var(--so-primary);
+}
+
+.sobre-card {
+  background-color: var(--so-surface);
+  border: 1px solid var(--so-border);
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-sizing: border-box;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.sobre-card-cta {
+  text-align: center;
+}
+
+.sobre-section-title {
+  margin: 0 0 12px;
+  font-size: 1.3rem;
+  color: var(--so-primary);
+}
+
+.sobre-text {
+  margin: 0 0 14px;
+  line-height: 1.65;
+  font-size: 1.02rem;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.sobre-text:last-child {
+  margin-bottom: 0;
+}
+
+.sobre-card-cta .sobre-text {
+  text-align: center;
+}
+
+.sobre-whats-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  min-width: 220px;
+  max-width: 100%;
+  margin: 18px auto 0;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background-color: var(--so-primary);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(31, 78, 121, 0.22);
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.sobre-whats-link:hover {
+  background-color: var(--so-primary-dark);
+  transform: translateY(-1px);
+}
+
+.sobre-voltar-topo {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 40;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--so-primary);
+  color: #ffffff;
+  font-size: 1.25rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+}
+
+.sobre-voltar-topo:hover {
+  background-color: var(--so-primary-dark);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .sobre-card {
+    padding: 20px 18px;
+  }
+
+  .sobre-title {
+    font-size: 1.5rem;
+  }
+
+  .sobre-voltar-topo {
+    right: 14px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}
